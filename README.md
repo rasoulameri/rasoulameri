@@ -1,28 +1,42 @@
 <!--
-🌟 GitHub Profile README for Rasoul Ameri
-Main profile page structure with categorized project tables
+GitHub Profile README for Rasoul Ameri, Ph.D.
+Academic Research and Applied AI Portfolio
 -->
 
-<h1 align="center">Hi there 👋, I'm <strong>Rasoul Ameri</strong></h1>
-<h3 align="center">🎓 PhD Candidate in Artificial Intelligence | 💻 Machine Learning Engineer | 🧠 AI Researcher</h3>
+<h1 align="center">Hi there 👋, I'm <strong>Rasoul Ameri, Ph.D.</strong></h1>
+
+<h3 align="center">
+  🎓 Postdoctoral Researcher | 🧠 AI Researcher | 💻 Machine Learning Engineer
+</h3>
 
 <p align="center">
-  I build intelligent, interpretable, and efficient AI systems that combine <strong>deep learning, computer vision, time-series forecasting, and signal processing</strong> — transforming data into insight and impact.
+  <strong>Kaohsiung Medical University (KMU), Taiwan</strong>
+</p>
+
+<p align="center">
+  I develop intelligent, interpretable, and efficient AI systems by combining
+  <strong>machine learning, deep learning, computer vision, signal processing,
+  and mathematical modeling</strong> to address real-world challenges in
+  healthcare, industry, and scientific research.
 </p>
 
 ---
 
 ## 🧩 About Me
 
-- 🔬 Researching **AI for Healthcare**, **Explainable Multimodal AI**, and **Time-Series Forecasting**
-- ⚙️ Experienced in **Deep Learning**, **Transformer Architectures**, and **Reinforcement Learning**.
-- 💡 Passionate about bridging research and practical applications in **Computer Vision**.
-- 🌍 Based in Taiwan | 🌱 Constantly exploring **PyTorch**, **Vision Transformers**, and **MLOps**
-- 📫 Reach me via: [rasoulameri.github.io/](https://rasoulameri.github.io/)
+- 🎓 **Ph.D. in Information Management**, National Yunlin University of Science and Technology (YunTech), Taiwan.
+- 🔬 **Postdoctoral Researcher** at Kaohsiung Medical University (KMU), Taiwan.
+- 🧠 Research interests in **Artificial Intelligence, Computer Vision, Biomedical AI, Physiological Signal Processing, and Time-Series Analysis**.
+- ⚙️ Experienced in **Deep Learning, Transformer Architectures, Statistical Learning, and Mathematical Modeling**.
+- 💡 Interested in **Explainable AI, Multimodal Learning, Vision-Language Models, and Agentic AI**.
+- 💻 Bridging theoretical research, algorithm development, and practical AI engineering.
+- 🤝 Open to **academic research collaborations and applied AI projects**.
+- 🌍 Based in Kaohsiung, Taiwan.
+- 📫 Personal website: [rasoulameri.github.io](https://rasoulameri.github.io/)
 
 ---
 
-## 🧠 Professional Skillset
+## 🧠 Technical Skills & Frameworks
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Pytorch_logo.png" height="60" alt="PyTorch"/>
@@ -50,7 +64,7 @@ Main profile page structure with categorized project tables
 
 ---
 
-## 🛠️ Tools I Use
+## 🛠️ Development Tools & Platforms
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" height="55" alt="Windows"/>
@@ -64,7 +78,7 @@ Main profile page structure with categorized project tables
 
 ---
 
-# 👁️ Computer Vision Projects
+# 👁️ Computer Vision & Visual Intelligence
 
 | Name | Description | Repository |
 |------|-------------|------------|
@@ -75,7 +89,7 @@ Main profile page structure with categorized project tables
 
 ---
 
-# 🧮 Machine Learning
+# 🧮 Machine Learning & Explainable AI
 
 | Name | Description | Repository |
 |------|-------------|------------|
@@ -83,7 +97,7 @@ Main profile page structure with categorized project tables
 
 ---
 
-# 🧠 Deep Learning Projects
+# 🧠 Deep Learning & Neural Architectures
 
 | Name | Description | Repository |
 |------|-------------|------------|
@@ -91,7 +105,7 @@ Main profile page structure with categorized project tables
 
 ---
 
-# 📈 Time Series Forecasting Projects
+# 📈 Time-Series Analysis & Forecasting
 
 | Name | Description | Repository |
 |------|-------------|------------|
@@ -99,13 +113,18 @@ Main profile page structure with categorized project tables
 
 ---
 
-# 〰️ Signal Processing Projects
+# 〰️ Signal Processing & Biomedical AI
+Research and development in:
+- Physiological Signal Processing
+- Biomedical Signal Analysis
+- EEG Classification and Brain-Computer Interfaces (BCI)
+- Dictionary Learning and Representation Learning
 
-*Coming soon...*
+Related publications and research contributions are available on my [academic website](https://rasoulameri.github.io/publications.html).
 
 ---
 
-## 📈 GitHub Analytics
+## 📈 GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=rasoulameri&show_icons=true&theme=radical" height="200" />
@@ -113,7 +132,7 @@ Main profile page structure with categorized project tables
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Academic & Professional Profiles
 
 <p align="center">
   <a href="https://rasoulameri.github.io" target="_blank"><img src="https://img.shields.io/badge/Website-rasoulameri.github.io-blue?style=flat-square&logo=google-chrome"></a>
