@@ -138,7 +138,9 @@ Related publications and research contributions are available on my [academic we
   <a href="https://rasoulameri.github.io" target="_blank"><img src="https://img.shields.io/badge/Website-rasoulameri.github.io-blue?style=flat-square&logo=google-chrome"></a>
   <a href="https://linkedin.com/in/rasoulameri" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Rasoul%20Ameri-blue?style=flat-square&logo=linkedin"></a>
   <a href="mailto:rasoul.ameri90@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-rasoul.ameri90@gmail.com-red?style=flat-square&logo=gmail"></a>
-  <a href="https://scholar.google.com/" target="_blank"><img src="https://img.shields.io/badge/Google%20Scholar-Scholar-blue?style=flat-square&logo=googlescholar"></a>
-</p>
+<a href="https://scholar.google.com/citations?user=M7oxYsIAAAAJ"
+   target="_blank">
+  <img src="https://img.shields.io/badge/Google%20Scholar-Profile-blue?style=flat-square&logo=googlescholar">
+</a></p>
 
 ---
